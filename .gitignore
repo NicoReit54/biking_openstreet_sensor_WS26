@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# OBS demo run outputs
+data_demo/
+results_demo/
